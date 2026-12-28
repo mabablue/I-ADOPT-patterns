@@ -1,0 +1,7 @@
+- type: Design Pattern
+- subtype: Matrix Design Pattern
+- id: [MDP06](https://w3id.org/iadopt/pattern/MDP06)
+- name: flow
+- definition: Flow of material.
+- design: The flow part of the flux  is respresented with a  system of source and target, via the respective properties hasSource and hasTarget.
+- gh_issue: [issue #125](https://github.com/mabablue/I-ADOPT-examples-playground/issues/125)

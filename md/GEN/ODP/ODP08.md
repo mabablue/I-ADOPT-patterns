@@ -1,0 +1,7 @@
+- type: Design Pattern
+- subtype: ObjectOfInterest Design Pattern
+- id: [ODP08](https://w3id.org/iadopt/pattern/ODP08)
+- name: variable
+- definition: A variable taking the role of the observed object. 
+- design: Single entity.
+- gh_issue: [GDOP](https://github.com/mabablue/I-ADOPT-examples-playground/issues/50)

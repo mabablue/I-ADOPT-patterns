@@ -1,0 +1,7 @@
+- type: Design Pattern
+- subtype: ObjectOfInterest Design Pattern
+- id: [ODP06](https://w3id.org/iadopt/pattern/ODP06)
+- name: reference
+- definition: A system of entities where one entity endorses the role of reference for another entity.
+- design: An asymmetric system of type flow where the denominator is the target of the entity for which the property is observed.
+- gh_issue: [nearest neighbour habitat patch](https://github.com/mabablue/I-ADOPT-examples-playground/issues/19)

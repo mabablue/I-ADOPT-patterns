@@ -1,0 +1,7 @@
+- type: Design Pattern
+- subtype: ObjectOfInterest Design Pattern
+- id: [ODP03](https://w3id.org/iadopt/pattern/ODP03)
+- name: single
+- definition: A single, distinguishable "object" in the universe, for which a property is measured.
+- design: Single entity.
+- gh_issue: [building](https://github.com/mabablue/I-ADOPT-examples-playground/issues/166)
