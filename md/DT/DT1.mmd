@@ -5,28 +5,28 @@ flowchart TD
     A[Check <br> observation <br> results or <br> description] --> B{Are units  <br> associated with <br> the result values? <br> Percentage is <br> not a unit}:::white
     
     %% Branch: Units Present -> QUANTITY (Ratio Scale with Units)
-    B --> |true|N[<a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT3.mmd'>DT3</a><br>]
+    B --> |true|N[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT3.mmd'>DT3</a><br>]
     
     %% Branch: Unitless Path
     B --> |false|C{Are the results <br> categorical  or <br> quantitative / temporal?}:::white
     
     %% Categorical Branch (Binary, Nominal, Ordinal)
     C -- categorical --> D{Which <br> categorical <br> scale applies?}:::white
-    D -- binary --> E[BOOLEAN <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP103.md'>VDP103</a><br>]
-    D -- nominal -->F[NOMINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP101.md'>VDP101</a><br>]
-    D -- ordinal -->G[ORDINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP102.md'>VDP102</a><br>]
+    D -- binary --> E[BOOLEAN <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP103.md'>VDP103</a><br>]
+    D -- nominal -->F[NOMINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP101.md'>VDP101</a><br>]
+    D -- ordinal -->G[ORDINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP102.md'>VDP102</a><br>]
     C -- quantitative / temporal-->H{Which <br> scale applies?}:::white
     H -- natural-numbers -->I{Normalized?}:::white
-    I --> |true|Q[NORMALIZED <br> COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP108.md'>VDP108</a><br>]
-    I --> |false|P[COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP104.md'>VDP104</a><br>]
-    H -- non-count-discrete -->O[DISCRETE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP105.md'>VDP105</a><br>]
-    H -- time-instant / date -->K[INSTANT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP106.md'>VDP106</a><br>]
-    H -- continuous-intermediates -->L[INTERVAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP107.md'>VDP107</a><br>]
-    H -- ratio -->M[<a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT2.mmd'>DT2</a><br>]
+    I --> |true|Q[NORMALIZED <br> COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP108.md'>VDP108</a><br>]
+    I --> |false|P[COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP104.md'>VDP104</a><br>]
+    H -- non-count-discrete -->O[DISCRETE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP105.md'>VDP105</a><br>]
+    H -- time-instant / date -->K[INSTANT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP106.md'>VDP106</a><br>]
+    H -- continuous-intermediates -->L[INTERVAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP107.md'>VDP107</a><br>]
+    H -- ratio -->M[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT2.mmd'>DT2</a><br>]
 
    %% Terminal Pattern Routing
     %% Rule A (Geometric extent), Count per Volume, & Intrinsic -> SINGLE (VDP33)
-    E --> R[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
+    E --> R[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
     F --> R
     G --> R
     Q --> R
@@ -35,7 +35,7 @@ flowchart TD
     K --> R
     L --> R
     M --> R
-    Q --> S[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP05.md'>ODP05</a>]:::satblue
+    Q --> S[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP05.md'>ODP05</a>]:::satblue
     classDef blue fill:#90D5FF
     classDef satblue fill:#57B9FF
     classDef white fill:#f3f6f4
