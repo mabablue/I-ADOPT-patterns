@@ -30,13 +30,16 @@ Be as precise as possible. Use a known physical quantity rather than a community
 Find one <code>Property</code> pattern that applies to your variable using the decision trees.
 
 **Decision trees:**
-- [qualitative properties](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT0.mmd)
+- [non-ratio unitless](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT1.mmd)
 
 In case it is a quantitative property with units and the units are known for the values, they can be useful for the recognition of the exact property addressed. [Here](https://i-adopt.github.io/terminologies/unit2property/) you can look up the property based on the unit. 
-- [quantitative properties](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT2.mmd)
-- [derived properties](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT3.mmd)
-- [flux properties](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT4.mmd)
-- [ratio properties](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd)
+- [ratio dimensionless](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT2.mmd)
+- [base quantities](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT3.mmd)
+- [non-ratio derived](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT4.mmd)
+- [time-based rates](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT5.mmd)
+- [single substance ratios](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT6.mmd)
+- [different substance ratios](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT7.mmd)
+- [area-based ratios](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT8.mmd)
 
 Demo example <code>Property</code> pattern:
 *Are there units associated with the result values? yes (molecules/m2) -> quantitative property -> derived property -> ratio -> quantities of different types -> no time in the denominator -> denominator is area -> numerator is entity -> [AREAL NUMBER DENSITY VDP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP127.yaml)* 
