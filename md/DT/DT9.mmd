@@ -3,18 +3,16 @@ title: OBJECT OF INTEREST
 ---
 flowchart TD
     A(VARIABLE):::green --> AB{Is there more <br> than one <br> property <br> involved?}:::white
-    AB --> |false|B{Is the entity <br> semantically <br> convoluted?}:::white
+    AB --> |false|B{Is it a system <br> of entities?}:::white
     AB --> |true|O{Is there more <br> than one <br> ObjectOfInterest <br> involved?}:::white
-    B --> |true|C[CONVOLUTED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/VDP37.yaml'>VDP07</a>]:::satblue
-    B --> |false|D{Is it a system <br> of entities?}:::white
-    D --> |false|E[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/VDP33.yaml'>VDP03</a>]:::satblue
-    D --> |true|F{Are the entities <br> equal <br> in the system?}:::white
-    F --> |true|G[TWO EQUAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/VDP34.yaml'>VDP04</a>]:::satblue
+    B --> |false|E[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
+    B --> |true|F{Are the entities <br> equal <br> in the system?}:::white
+    F --> |true|G[TWO EQUAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP04.md'>ODP04</a>]:::satblue
     F --> |false|H{Is one entity <br> a reference <br> for the other?}:::white
-    H --> |true|I[REFERENCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/VDP36.yaml'>VDP06</a>]:::satblue
-    H --> |false|J[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/VDP35.yaml'>VDP05</a>]:::satblue
-    O --> |false|Q[PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/VDP38.yaml'>VDP08</a>]:::satblue
-    O --> |true|R[VARIABLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/VDP39.yaml'>VDP09</a>]:::satblue
+    H --> |true|I[REFERENCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP06.md'>ODP06</a>]:::satblue
+    H --> |false|J[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP05.md'>ODP05</a>]:::satblue
+    O --> |false|Q[PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP07.md'>ODP07</a>]:::satblue
+    O --> |true|R[VARIABLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP08.md'>ODP08</a>]:::satblue
    classDef blue fill:#90D5FF
    classDef satblue fill:#57B9FF 
    classDef white fill:#f3f6f4
