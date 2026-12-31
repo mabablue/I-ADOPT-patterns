@@ -9,12 +9,15 @@ flowchart TD
     D --> |true|E[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT3.mmd'>DT3</a><br>]
     D --> |false|F{Is it a non-ratio derived quantity?}
     F --> |true|G[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT4.mmd'>DT4</a><br>]
-    F --> |false|H[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT5.mmd'>DT5</a><br>]
+    F --> |false|H{Time in the denominator?}
+
     
     %% Branch: Unitless Path
     B --> |false|C{Do results represent <br> dimensionless ratios?}
     C --> |true|K[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT2.mmd'>DT2</a><br>]
-    C --> |false|I{Time in the denominator?}
-    I --> |false|L[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT6.mmd'>DT6</a><br>]
-    I --> |true|J[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT7.mmd'>DT7</a><br>]
+    C --> |false|I[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT1.mmd'>DT1</a><br>]
+    
+   
+    H --> |false|L[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT6.mmd'>DT6</a><br>]
+    H --> |true|J[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT5.mmd'>DT5</a><br>]
     
