@@ -13,7 +13,7 @@ flowchart TD
     C -- Mass/Volume --> F{Area in the <br> denominator?}:::white
     F --> |false|KL{Involves a start and a target points?}:::white
     KL --> |false|D
-    KL --> true|K[FLUX SIMPLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP133.md'>VDP133</a>]
+    KL --> true|O[FLUX SIMPLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP133.md'>VDP133</a>]
     F --> |true|G{Area constrained?}:::white 
     G --> |true|H[FLUX COMPLEX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP134.md'>VDP134</a>]
     G --> |false|I
@@ -22,11 +22,13 @@ flowchart TD
     D --> L[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue 
     BC --> L
     J --> L
+    O --> L
     K --> L
     I --> L
     I --> M[FLOW <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/MDP06.md'>MDP06</a>]:::blue 
     H --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP05.md'>ODP05</a>]:::satblue 
     H --> M
+    O --> M
     
    classDef blue fill:#90D5FF
    classDef satblue fill:#57B9FF 
