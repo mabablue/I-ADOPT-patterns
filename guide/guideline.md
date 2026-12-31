@@ -42,7 +42,7 @@ In case it is a quantitative property with units and the units are known for the
 - [area-based ratios](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT8.mmd)
 
 Demo example <code>Property</code> pattern:
-*Are there units associated with the result values? yes (molecules/m2) -> quantitative property -> derived property -> ratio -> quantities of different types -> no time in the denominator -> denominator is area -> numerator is entity -> [AREAL NUMBER DENSITY VDP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP127.yaml)* 
+*Are there units associated with the result values? yes (molecules/m2) -> quantitative property -> derived property -> ratio -> quantities of different types -> no time in the denominator -> denominator is area -> numerator is entity -> [ENTITY PER AREA VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md)* 
 
 
 <img width="180" height="66" alt="image" src="https://github.com/user-attachments/assets/78d014ea-40f5-49c4-8d07-f3f752b40be7" />
