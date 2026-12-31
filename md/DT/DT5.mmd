@@ -11,7 +11,9 @@ flowchart TD
     E --> |true|J[VELOCITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP131.md'>VDP131</a>] 
     E --> |false|K[LINEAR RATE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP125.md'>VDP125</a>] 
     C -- Mass/Volume --> F{Area in the <br> denominator?}:::white
-    F --> |false|I[FLUX SIMPLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP133.md'>VDP133</a>]
+    F --> |false|KL{Involves a start and a target points?}:::white
+    KL --> |false|D
+    KL --> true| K[FLUX SIMPLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP133.md'>VDP133</a>]
     F --> |true|G{Area constrained?}:::white 
     G --> |true|H[FLUX COMPLEX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP134.md'>VDP134</a>]
     G --> |false|I
