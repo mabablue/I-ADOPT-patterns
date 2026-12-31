@@ -5,7 +5,11 @@ flowchart TD
     A[Check <br> observation <br> results or <br> description] --> B{Are units  <br> associated with <br> the result values?}:::white
     
     %% Branch: Units Present -> QUANTITY (Ratio Scale with Units)
-    B --> |true|N[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT3.mmd'>DT3</a><br>]
+    B --> |true|D{Is it a base quantity?}
+    D --> |true|E[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT3.mmd'>DT3</a><br>]
+    D --> |false|F{Is it a non-ratio derived quantity?}
+    F --> |true|G[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT4.mmd'>DT4</a><br>]
+    F --> |false|H[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT5.mmd'>DT5</a><br>]
     
     %% Branch: Unitless Path
     B --> |false|C{Do results represent <br> dimensionless ratios?}
