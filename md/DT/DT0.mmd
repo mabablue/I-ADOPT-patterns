@@ -18,6 +18,10 @@ flowchart TD
     C --> |false|I[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT1.mmd'>DT1</a><br>]
     
    
-    H --> |false|L[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT6.mmd'>DT6</a><br>]
+    H --> |false|L{Only one substance <br> / entity involved?}
     H --> |true|J[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT5.mmd'>DT5</a><br>]
-    
+
+    L --> |true|M[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT6.mmd'>DT6</a><br>]
+    L --> |false|N{Area in the denominator?}
+    N --> |false|O[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT7.mmd'>DT7</a><br>]
+    N --> |true|P[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT8.mmd'>DT8</a><br>]
