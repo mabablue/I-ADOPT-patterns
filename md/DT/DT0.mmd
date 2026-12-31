@@ -5,23 +5,29 @@ flowchart TD
     A[Check <br> observation <br> results or <br> description] --> B{Are units  <br> associated with <br> the result values?}:::white
     
     %% Branch: Units Present -> QUANTITY (Ratio Scale with Units)
-    B --> |true|D{Is it a base quantity?}
+    B --> |true|D{Is it a base quantity?}:::white
     D --> |true|E[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT3.mmd'>DT3<br>Base quantities</a>]
-    D --> |false|F{Is it a non-ratio derived quantity?}
+    D --> |false|F{Is it a non-ratio derived quantity?}:::white
     F --> |true|G[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT4.mmd'>DT4<br>Non-ratio derived</a>]
-    F --> |false|H{Time in the denominator?}
+    F --> |false|H{Time in the denominator?}:::white
 
     
     %% Branch: Unitless Path
-    B --> |false|C{Do results represent <br> dimensionless ratios?}
+    B --> |false|C{Do results represent <br> dimensionless ratios?}:::white
     C --> |true|K[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT2.mmd'>DT2 <br> Ratio dimensionless</a>]
     C --> |false|I[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT1.mmd'>DT1<br> Non-ratio unitless</a>]
     
    
-    H --> |false|L{Only one substance <br> / entity involved?}
+    H --> |false|L{Only one substance <br> / entity involved?}:::white
     H --> |true|J[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT5.mmd'>DT5<br>Time-based rate</a>]
 
     L --> |true|M[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT6.mmd'>DT6<br>Single substance ratio</a>]
-    L --> |false|N{Area in the denominator?}
+    L --> |false|N{Area in the denominator?}:::white
     N --> |false|O[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT7.mmd'>DT7<br>Different substances ratio</a>]
     N --> |true|P[<a href='https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT8.mmd'>DT8<br>Area-based ratios</a>]
+
+classDef blue fill:#90D5FF
+   classDef satblue fill:#57B9FF 
+   classDef white fill:#f3f6f4
+   classDef green fill:#6aa84f
+
