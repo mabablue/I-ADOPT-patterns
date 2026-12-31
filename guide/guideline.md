@@ -56,11 +56,10 @@ Demo example <code>Property</code> pattern:
 Find one <code>Object of Interest</code> pattern that applies for your variable using the decision trees.
 
 **Decision trees:**
-- As shortcut (works for most variables) [Property vs Object of Interest vs Matrix](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT7.mmd)
-- [Ratio Object of Interests](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd) including also specialized cases
-- [Complex Object of Interests](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT6.mmd) involving systems or more than one property in a variable
+- As shortcut (works for most variables) [Object of Interest Patterns](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT9.mmd)
 
-Demo example <code>Object of Interest</code> pattern: *[Ratio Object of Interests](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd) -> Areal density -> [RATIO VDP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP127.yaml) -> Asymmetric System (numerator: ozone / denominator: area)*
+
+Demo example <code>Object of Interest</code> pattern: *[Ratio Object of Interests](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd) -> Entity per area -> [ENTITY PER AREA VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md) -> Asymmetric System (numerator: ozone / denominator: area)*
 
 <img width="383" height="151" alt="image" src="https://github.com/user-attachments/assets/b9d1aba0-57c9-40a6-8454-8bf4c67a02d4" />
 
@@ -71,10 +70,9 @@ Demo example <code>Object of Interest</code> pattern: *[Ratio Object of Interest
 Find one <code>Matrix</code> pattern that applies for your variable using the decision trees.
 
 **Decision trees:**
-- As shortcut: [Property vs Object of Interest vs Matrix](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT7.mmd)
-- [Matrix](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT8.mmd)
+- [Matrix](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT11.mmd)
 
-Demo example <code>Matrix</code> pattern: *no material flow, no natural process, no reference area, no different embedding material, but a [natural container VDP37](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP41.yaml) -> Simple Matrix* 
+Demo example <code>Matrix</code> pattern: *no material flow, no natural process, no reference area, no different embedding material, but a [natural container MDP02](https://github.com/mabablue/I-ADOPT-patterns/blob/main/pattern/MDP04.yaml) -> Simple Matrix* 
 
 <img width="164" height="59" alt="image" src="https://github.com/user-attachments/assets/4b6a4dd5-8e48-4bec-ac16-5bbcc209d77f" />
 
