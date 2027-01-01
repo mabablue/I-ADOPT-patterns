@@ -2,15 +2,15 @@
 # Specification-level metadata: who made this crosswalk, under which terms,
 # what it relates, and why. These are the fields a registry harvests.
 # ---------------------------------------------------------------------------
-id: http://example.org/iadopt/transforms/vcp127-to-vdp127
-title: I-ADOPT VCP127 (column content) to VDP127 (areal density)
+id: https://w3id.org/iadopt/pattern/TS137
+title: VCP137 to VDP137
 description: >-
   Rewrites an I-ADOPT variable decomposed with the Single object-of-interest
-  pattern (ODP33, as used by community pattern VCP127) into the ratio pattern
-  (ODP35, as required by variable design pattern VDP127), following mapping
+  pattern (ODP03, as used by community pattern VCP137) into the ratio pattern
+  (ODP05, as required by variable design pattern VDP137), following mapping
   rule MR2. The object of interest becomes the numerator of an asymmetric
-  system. The denominator is area, which VCP127 leaves implicit in the
-  property ("content" = quantity per unit area, PDP127). The vertical column
+  system. The denominator is area, which VCP137 leaves implicit in the
+  property ("content" = quantity per unit area, PDP137). The vertical column
   extent moves out of the property and into a constraint on the area.
 version: 0.1.0
 publication_date: 2026-11-27
@@ -61,15 +61,15 @@ prefixes:
 # version and a location it can be loaded from.
 # ---------------------------------------------------------------------------
 source_schema:
-  name: iadopt_vcp127
-  schema_uri: http://example.org/iadopt/schema/vcp127
+  name: iadopt_vcp137
+  schema_uri: http://example.org/iadopt/schema/vcp137
   version: 0.1.0
-  source_file: iadopt-vcp127.schema.yaml
+  source_file: iadopt-vcp137.schema.yaml
 target_schema:
-  name: iadopt_vdp127
-  schema_uri: http://example.org/iadopt/schema/vdp127
+  name: iadopt_vdp137
+  schema_uri: http://example.org/iadopt/schema/vdp137
   version: 0.1.0
-  source_file: iadopt-vdp127.schema.yaml
+  source_file: iadopt-vdp137.schema.yaml
 
 # ---------------------------------------------------------------------------
 # The rules. Every derivation carries its own description, and the one that
@@ -78,7 +78,7 @@ target_schema:
 class_derivations:
   Variable:
     populated_from: Variable
-    description: One VCP127 variable becomes one VDP127 variable.
+    description: One VCP137 variable becomes one VDP137 variable.
     slot_derivations:
       id:
         populated_from: id
@@ -99,7 +99,7 @@ class_derivations:
         description: >-
           Property terms are translated through an explicit lookup table.
           Unmapped properties come out empty, so the result fails validation
-          instead of silently carrying a property VDP127 does not allow.
+          instead of silently carrying a property VDP137 does not allow.
         comments:
           - >-
             actris_vocab:columnmolecularcontent skos:narrowMatch
@@ -120,11 +120,11 @@ class_derivations:
             slot_derivations:
               hasNumerator:
                 populated_from: hasObjectOfInterest
-                description: The VCP127 object of interest.
+                description: The VCP137 object of interest.
               hasDenominator:
                 value: http://vocab.nerc.ac.uk/collection/S06/current/S0600146/
                 description: >-
-                  Area (S06:S0600146/). A constant, because PDP127 fixes the
+                  Area (S06:S0600146/). A constant, because PDP137 fixes the
                   base reference entity of an areal density to an area.
       hasConstraint:
         description: >-
