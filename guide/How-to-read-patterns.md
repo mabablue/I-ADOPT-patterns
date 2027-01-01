@@ -39,11 +39,7 @@ Variable Community Patterns are alternative decompositions as practiced by commu
 | Variable Design Pattern Schema (VDPS) | LinkML Schema defining a Variable Design Pattern. | Specification |
 | Validation Shape (VS) | Defines a machine-readable set of constraints (such as a SHACL shape) used to validate whether a variable instance conforms to the structure and rules of a Variable Design Pattern. | Specification |
 
+<img width="1099" height="285" alt="image" src="https://github.com/user-attachments/assets/a4fcfa8d-1a2e-4896-99d5-c1f94b949c55" />
 
-- **Property Design Pattern (PDP)**: Defines requirements on the property being observed or quantified.
-- **Object of Interest Design Pattern (ODP)**: Defines the entity or system structure (e.g., single entity, ratio, symmetric/asymmetric system).
-- **Matrix Design Pattern (MDP)** *(optional)*: Defines the environmental or embedding matrix context when relevant.
-- **Constraint Type (CT)** *(optional)*: Declares required qualifiers or reference points (e.g., reference, spatial, or temporal constraints).
-- **[Variable Community Pattern (VCP)](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Guide/VCP.md)** *(optional, domain-specific)*: Specializes or overrules the core VDP according to domain conventions (e.g., atmospheric sciences).
-- **[Mapping Rule (MR)](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Guide/MR.md)** *(optional)*: Captures cross-pattern alignments, relationships, or community equivalences (`exactMatch`, `relatedMatch`, etc.).
-- **SHACL Shapes (`associated_shacl`)** *(optional)*: Validates that instantiated variables conform to the selected pattern decomposition.
+
+
