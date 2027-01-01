@@ -1,4 +1,4 @@
-"""Validate A and B, run the VCP127 -> VDP127 transformation on A and compare with B."""
+"""Validate A and B, run the VCP137 -> VDP137 transformation."""
 
 import sys
 from pathlib import Path
@@ -23,12 +23,12 @@ def check_valid(label, obj, schema):
 
 
 a, b = load("variable-a.yaml"), load("variable-b.yaml")
-ok = check_valid("A", a, "iadopt-vcp127.schema.yaml")
+ok = check_valid("A", a, "https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCPS/VCPS137.schema.yaml")
 ok &= check_valid("B", b, "iadopt-vdp127.schema.yaml")
 
 tr = ObjectTransformer()
-tr.source_schemaview = SchemaView(str(HERE / "iadopt-vcp127.schema.yaml"))
-tr.target_schemaview = SchemaView(str(HERE / "iadopt-vdp127.schema.yaml"))
+tr.source_schemaview = SchemaView(str(HERE / "https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCPS/VCPS137.schema.yaml"))
+tr.target_schemaview = SchemaView(str(HERE / "https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDPS/VDPS137.schema.yaml"))
 tr.load_transformer_specification(HERE / "vcp127-to-vdp127.transformation.yaml")
 derived = tr.map_object(a, source_type="Variable")
 
