@@ -28,7 +28,7 @@ The VDP is described by two different machine-actionable specifications:
 * **Variable Design Pattern Schema (VDPS)**: A declarative LinkML-Map specification that describes the shape of a record detailing the existing fields, what kind of value each takes and which are required. It serves as blueprint for subsequent transformation between patterns.
 * **SHACL Shapes (VDPC)**: Validates that the instantiated variables conform to the structural rules and constraints of the selected pattern decomposition.
 
-Variable Community Patterns are alternative decompositions as practiced by communities and require a crosswalk between different patterns based on a transformation specification. More details are explained in Chapter 4. Semantic Interoperability.
+Variable Community Patterns are alternative decompositions as practiced by communities and require a crosswalk between different patterns based on a transformation specification.
 
 **Table 2: Specification and Validation Classes of the I-ADOPT Pattern Ontology**
 
