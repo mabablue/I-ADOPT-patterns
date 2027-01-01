@@ -127,7 +127,7 @@ Here we use a domain-specific property: column molecular content, for which a Va
 
 ### Mapping to Core Pattern
 
-To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic areal density pattern ([VDP137]((https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md)) via [MR2](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/addf99e99a37f1b09a74e31678efb23b9b92ee53/mapping/MR2.md):
+To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic entity per area pattern ([VDP137]((https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md)) via [transformation file TS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/TS/TS137.transformation.yaml):
 
 * [VCP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCP/VCP137.md) (Community): _Property: column molecular content + ObjectOfInterest: ozone + Matrix: atmospheric column_
 * [VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md) (Generic Core): _Property: entity per area + ObjectOfInterest: ozone/area ratio system_ 
