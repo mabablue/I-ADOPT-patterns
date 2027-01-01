@@ -123,7 +123,7 @@ As the demo example is a recurring variable in Atmospheric Sciences, <code>Varia
 Here we use a domain-specific property: column molecular content, for which a Variable Community Pattern [VCP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/CommunityPatterns/AtmosphericSciences/VCP127.md) is available which incorporates two simplifications over the neutral pattern:
 
 1. The constraint on the denominator (the vertical integration scope) is encapsulated directly within the domain property (column molecular content). However a constraint is still needed to specify if the total or the partial column is meant.
-2. The focus shifts from an abstract mathematical system (substance per unit area) to the physical target substance itself. The <code>Object of Interest</code> resolves to the substance of interest (ozone, using [ODP33](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/addf99e99a37f1b09a74e31678efb23b9b92ee53/pattern/ODP33.md): Single Entity or a defined chemical mixture), while the surrounding physical column environment is explicitly captured as the *<code>Matrix</code> (MDP41: atmosphere).
+2. The focus shifts from an abstract mathematical system (substance per unit area) to the physical target substance itself. The <code>Object of Interest</code> resolves to the substance of interest (ozone, using [ODP03](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP03.md): Single Entity or a defined chemical mixture), while the surrounding physical column environment is explicitly captured as the *<code>Matrix</code> (MDP41: atmosphere).
 
 ### Mapping to Core Pattern
 
