@@ -1,0 +1,81 @@
+id: https://w3id.org/iadopt/pattern/VDPS137
+name: entity per area
+description: >-
+  Minimal LinkML rendering of an I-ADOPT variable that follows VDP137: the object of interest is an asymmetric ratio system (ODP05) with a numerator and a denominator.
+version: 0.1.0
+license: https://creativecommons.org/publicdomain/zero/1.0/
+see_also:
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/VDP05.md
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/PDP/PDP137.md
+  - https://github.com/mabablue/I-ADOPT-examples-playground/blob/main/ECV/Atmosphere/Ozone.ttl
+prefixes:
+  linkml: https://w3id.org/linkml/
+  iop: https://w3id.org/iadopt/ont/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  ex: http://example.org/iadopt/challenge/
+default_prefix: iop
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  Variable:
+    class_uri: iop:Variable
+    tree_root: true
+    slots:
+      - id
+      - label
+      - comment
+      - hasObjectOfInterest
+      - hasMatrix
+      - hasProperty
+      - hasConstraint
+  AsymmetricSystem:
+    class_uri: iop:AsymmetricSystem
+    description: ODP05 (ratio).
+    slots:
+      - hasNumerator
+      - hasDenominator
+  Constraint:
+    class_uri: iop:Constraint
+    slots:
+      - label
+      - constrains
+
+slots:
+  id:
+    identifier: true
+    range: uriorcurie
+  label:
+    slot_uri: rdfs:label
+  comment:
+    slot_uri: rdfs:comment
+  hasObjectOfInterest:
+    slot_uri: iop:hasObjectOfInterest
+    range: AsymmetricSystem
+    inlined: true
+    required: true
+  hasNumerator:
+    slot_uri: iop:hasNumerator
+    range: uriorcurie
+    required: true
+  hasDenominator:
+    slot_uri: iop:hasDenominator
+    range: uriorcurie
+    required: true
+  hasMatrix:
+    slot_uri: iop:hasMatrix
+    range: uriorcurie
+  hasProperty:
+    slot_uri: iop:hasProperty
+    range: uriorcurie
+    required: true
+  hasConstraint:
+    slot_uri: iop:hasConstraint
+    range: Constraint
+    multivalued: true
+    inlined_as_list: true
+  constrains:
+    slot_uri: iop:constrains
+    range: uriorcurie
