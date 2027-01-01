@@ -126,8 +126,15 @@ Here we use a domain-specific property: column molecular content, for which a Va
 2. The focus shifts from an abstract mathematical system (substance per unit area) to the physical target substance itself. The <code>Object of Interest</code> resolves to the substance of interest (ozone, using [ODP03](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP03.md): Single Entity or a defined chemical mixture), while the surrounding physical column environment is explicitly captured as the *<code>Matrix</code> (MDP41: atmosphere).
 
 ### Mapping to Core Pattern
-
-To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic entity per area pattern ([VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md)) via transformation file [TS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/TS/TS137.transformation.yaml):
+The crosswalk between variable descriptions following a community pattern and a variable description following the variable design pattern for the same variable requires a machine-actionable transformation between the two and a documentation of the mapping itself.
 
 * [VCP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCP/VCP137.md) (Community): _Property: column molecular content + ObjectOfInterest: ozone + Matrix: atmospheric column_
-* [VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md) (Generic Core): _Property: entity per area + ObjectOfInterest: ozone/area ratio system_ 
+* [VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md) (Generic Core): _Property: entity per area + ObjectOfInterest: ozone/area ratio system_
+
+The machine needs a yaml representation using LinkML-Map for both: 
+* [VCPS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCPS/VCPS137.schema.yaml)
+* [VDPS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDPS/VDPS137.schema.yaml)
+
+To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic entity per area pattern ([VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md)) via transformation file [TS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/TS/TS137.transformation.yaml) and a [python script](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/PY/PY137.py). 
+
+ 
