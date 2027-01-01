@@ -7,8 +7,8 @@ description: >-
 version: 0.1.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
 see_also:
-  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/ebf5cc6ebbab80fb432ea5701bd86cd614be1f7a/pattern/domain_patterns/VCP127.md
-  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/ebf5cc6ebbab80fb432ea5701bd86cd614be1f7a/pattern/ODP33.md
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCP/VCP137.md
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP03.md
   - https://github.com/mabablue/I-ADOPT-examples-playground/blob/main/ECV/Atmosphere/OzoneCV.ttl
 prefixes:
   linkml: https://w3id.org/linkml/
