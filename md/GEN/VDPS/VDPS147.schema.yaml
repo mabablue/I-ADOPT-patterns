@@ -1,13 +1,13 @@
-id: https://w3id.org/iadopt/pattern/VDPS137
+id: https://w3id.org/iadopt/pattern/VDPS147
 name: entity per area
 description: >-
-  Minimal LinkML rendering of an I-ADOPT variable that follows VDP137: the object of interest is an asymmetric ratio system (ODP05) with a numerator and a denominator.
+  Minimal LinkML rendering of an I-ADOPT variable that follows VDP147: the object of interest is an asymmetric ratio system (ODP05) with a numerator and a denominator.
 version: 0.1.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
 see_also:
-  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md
   - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/VDP05.md
-  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/PDP/PDP137.md
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/PDP/PDP147.md
   - https://github.com/mabablue/I-ADOPT-examples-playground/blob/main/ECV/Atmosphere/Ozone.ttl
 prefixes:
   linkml: https://w3id.org/linkml/
