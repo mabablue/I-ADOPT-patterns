@@ -4,7 +4,7 @@
 
 <img width="1199" height="469" alt="image" src="https://github.com/user-attachments/assets/0544d4e1-c897-46da-9496-6ef6db288b12" />
 
-Variables are decomposed by using one pattern per component role (Property, Object of Interest, Matrix), supplemented by Constraint Types where needed. Because patterns need to have a persistent identifier with enough metadata to be reused, a small ontology is proposed. The proposed namespace is: \texttt{https://w3id.org/iadopt/pattern/}. 
+Variables are decomposed by using one pattern per component role (Property, Object of Interest, Matrix), supplemented by Constraint Types where needed. Because patterns need to have a persistent identifier with enough metadata to be reused, a small ontology is proposed. The proposed namespace is: *https://w3id.org/iadopt/pattern/*. 
 
 | Class | Description | Parent Class |
 | :--- | :--- | :--- |
