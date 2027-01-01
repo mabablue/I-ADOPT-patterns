@@ -135,6 +135,10 @@ The machine needs a yaml representation using LinkML-Map for both:
 * [VCPS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCPS/VCPS137.schema.yaml)
 * [VDPS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDPS/VDPS137.schema.yaml)
 
-To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic entity per area pattern ([VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md)) via transformation file [TS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/TS/TS137.transformation.yaml) and a [python script](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/PY/PY137.py). 
+To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic entity per area pattern ([VDP137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP137.md)) via transformation file [TS137](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/TS/TS137.transformation.yaml) and a [python script](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/PY/PY137.py). Also the variable instance itself needs to be represented using Link-ML yaml syntax for this transformation.
+
+The documentation of the crosswalk is achieved via SSSOM. Each SSSOM set has its own mapping_set_id, title, description, licence, date, sources and a curation_rule per row. The two variables as a whole are an exact match. Their property terms are not: the ACTRIS definition of column molecular content includes the vertical integral from surface to top of atmosphere, which areal number density does not, so the predicate is skos:narrowMatch (subject narrower than object). It points at a rule that is the transformation yaml file. 
+
+The mapping specification for I-ADOPT was kindly provided by Nico Matentzoglu from the RDA Mapping WG. 
 
  
