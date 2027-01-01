@@ -1,13 +1,13 @@
-id: https://w3id.org/iadopt/pattern/VCPS137
+id: https://w3id.org/iadopt/pattern/VCPS147
 name: entity per area
 description: >-
-  Minimal LinkML rendering of an I-ADOPT variable that follows VCP137:
+  Minimal LinkML rendering of an I-ADOPT variable that follows VCP147:
   a Single object of interest (ODP03) and an Entity as matrix.
   Shape of Variable A (OzoneCV.ttl).
 version: 0.1.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
 see_also:
-  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCP/VCP137.md
+  - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCP/VCP147.md
   - https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/ODP/ODP03.md
   - https://github.com/mabablue/I-ADOPT-examples-playground/blob/main/ECV/Atmosphere/OzoneCV.ttl
 prefixes:
