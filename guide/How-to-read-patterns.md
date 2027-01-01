@@ -4,71 +4,17 @@
 
 <img width="1199" height="469" alt="image" src="https://github.com/user-attachments/assets/0544d4e1-c897-46da-9496-6ef6db288b12" />
 
-ontology:
-  title: I-ADOPT Pattern Ontology
-  namespace: https://w3id.org/iadopt/pattern/
-  description: >-
-    Variables are decomposed by using one pattern per component role (Property,
-    Object of Interest, Matrix), supplemented by Constraint Types where needed.
-    Because patterns need to have a persistent identifier with enough metadata
-    to be reused, a small ontology is proposed.
+Variables are decomposed by using one pattern per component role (Property, Object of Interest, Matrix), supplemented by Constraint Types where needed. Because patterns need to have a persistent identifier with enough metadata to be reused, a small ontology is proposed. The proposed namespace is: \texttt{https://w3id.org/iadopt/pattern/}. 
 
-tables:
-  - id: tab:iadopt-patterns
-    title: Decision Tree and Pattern Classes of the I-ADOPT Pattern Ontology
-    classes:
-      - name: Decision Tree
-        abbreviation: DT
-        description: >-
-          Defines a structured branching structure of questions and conditions
-          that guides the selection of an I-ADOPT pattern for a variable.
-        parent_class: null
+Class,Description,Parent Class
+Decision Tree (DT),Defines a structured branching structure of questions and conditions that guides the selection of an I-ADOPT pattern for a variable.,—
+Pattern,"Defines requirements on the decomposition of a variable according to the I-ADOPT Interoperability Framework, as observed across recurring variable decompositions.",—
+Matrix Design Pattern (MDP),Defines the entity or system structure of the I-ADOPT Matrix component as observed across recurring variable decompositions.,Pattern
+Object of Interest Design Pattern (ODP),Defines the entity or system structure of the I-ADOPT Object-Of-Interest component as observed across recurring variable decompositions.,Pattern
+Property Design Pattern (PDP),Defines requirements on the I-ADOPT Property component as observed across recurring variable decompositions.,Pattern
+Variable Community Pattern (VCP),"Defines the complete set of human- and machine-readable instructions to orchestrate the decomposition of a variable into its I-ADOPT components, as practiced within a specific community.",Pattern
+Variable Design Pattern (VDP),"Defines the complete set of human- and machine-readable instructions to orchestrate the decomposition of a variable into its I-ADOPT components, as observed across recurring variable decompositions.",Pattern
 
-      - name: Pattern
-        abbreviation: null
-        description: >-
-          Defines requirements on the decomposition of a variable according to
-          the I-ADOPT Interoperability Framework, as observed across recurring
-          variable decompositions.
-        parent_class: null
-
-      - name: Matrix Design Pattern
-        abbreviation: MDP
-        description: >-
-          Defines the entity or system structure of the I-ADOPT Matrix component
-          as observed across recurring variable decompositions.
-        parent_class: Pattern
-
-      - name: Object of Interest Design Pattern
-        abbreviation: ODP
-        description: >-
-          Defines the entity or system structure of the I-ADOPT
-          Object-Of-Interest component as observed across recurring variable
-          decompositions.
-        parent_class: Pattern
-
-      - name: Property Design Pattern
-        abbreviation: PDP
-        description: >-
-          Defines requirements on the I-ADOPT Property component as observed
-          across recurring variable decompositions.
-        parent_class: Pattern
-
-      - name: Variable Community Pattern
-        abbreviation: VCP
-        description: >-
-          Defines the complete set of human- and machine-readable instructions
-          to orchestrate the decomposition of a variable into its I-ADOPT
-          components, as practiced within a specific community.
-        parent_class: Pattern
-
-      - name: Variable Design Pattern
-        abbreviation: VDP
-        description: >-
-          Defines the complete set of human- and machine-readable instructions
-          to orchestrate the decomposition of a variable into its I-ADOPT
-          components, as observed across recurring variable decompositions.
-        parent_class: Pattern
 
 The **Decision Trees (DT)** guide you to the appropriate **Variable Design Pattern (VDP)**.
 
