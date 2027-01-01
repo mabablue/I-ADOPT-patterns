@@ -42,7 +42,7 @@ In case it is a quantitative property with units and the units are known for the
 - [area-based ratios](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT8.mmd)
 
 Demo example <code>Property</code> pattern:
-*Are there units associated with the result values? yes (molecules/m2) -> quantitative property -> derived property -> ratio -> quantities of different types -> no time in the denominator -> denominator is area -> numerator is entity -> [ENTITY PER AREA VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md)* 
+*Are there units associated with the result values? yes (molecules/m2) -> quantitative property -> derived property -> ratio -> quantities of different types -> no time in the denominator -> denominator is area -> numerator is entity -> [entity per area constrained VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md)* 
 
 
 <img width="180" height="66" alt="image" src="https://github.com/user-attachments/assets/78d014ea-40f5-49c4-8d07-f3f752b40be7" />
@@ -59,7 +59,7 @@ Find one <code>Object of Interest</code> pattern that applies for your variable 
 - As shortcut (works for most variables) [Object of Interest Patterns](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT9.mmd)
 
 
-Demo example <code>Object of Interest</code> pattern: *[Ratio Object of Interests](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd) -> Entity per area -> [ENTITY PER AREA VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md) -> Asymmetric System (numerator: ozone / denominator: area)*
+Demo example <code>Object of Interest</code> pattern: *[Ratio Object of Interests](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd) -> entity per area constrained -> [entity per area constrained VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md) -> Asymmetric System (numerator: ozone / denominator: area)*
 
 <img width="383" height="151" alt="image" src="https://github.com/user-attachments/assets/b9d1aba0-57c9-40a6-8454-8bf4c67a02d4" />
 
@@ -129,13 +129,13 @@ Here we use a domain-specific property: column molecular content, for which a Va
 The crosswalk between variable descriptions following a community pattern and a variable description following the variable design pattern for the same variable requires a machine-actionable transformation between the two and a documentation of the mapping itself.
 
 * [VCP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCP/VCP147.md) (Community): _Property: column molecular content + ObjectOfInterest: ozone + Matrix: atmospheric column_
-* [VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md) (Generic Core): _Property: entity per area + ObjectOfInterest: ozone/area ratio system_
+* [VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md) (Generic Core): _Property: entity per area constrained + ObjectOfInterest: ozone/area ratio system_
 
 The machine needs a yaml representation using LinkML-Map for both: 
 * [VCPS147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/VCPS/VCPS147.schema.yaml)
 * [VDPS147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDPS/VDPS147.schema.yaml)
 
-To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic entity per area pattern ([VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md)) via transformation file [TS147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/TS/TS147.transformation.yaml) and a [python script](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/PY/PY147.py). Also the variable instance itself needs to be represented using Link-ML yaml syntax for this transformation.
+To maintain semantic interoperability across domains without losing atmospheric community semantics, this pattern is formally bridged back to the generic entity per area constrained pattern ([VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md)) via transformation file [TS147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/TS/TS147.transformation.yaml) and a [python script](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/COM/ACTRIS/PY/PY147.py). Also the variable instance itself needs to be represented using Link-ML yaml syntax for this transformation.
 
 The documentation of the crosswalk is achieved via SSSOM. Each SSSOM set has its own mapping_set_id, title, description, licence, date, sources and a curation_rule per row. The two variables as a whole are an exact match. Their property terms are not: the ACTRIS definition of column molecular content includes the vertical integral from surface to top of atmosphere, which areal number density does not, so the predicate is skos:narrowMatch (subject narrower than object). It points at a rule that is the transformation yaml file. 
 
