@@ -59,7 +59,7 @@ Find one <code>Object of Interest</code> pattern that applies for your variable 
 - As shortcut (works for most variables) [Object of Interest Patterns](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT9.mmd)
 
 
-Demo example <code>Object of Interest</code> pattern: *[Ratio Object of Interests](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd) -> entity per area constrained -> [entity per area constrained VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md) -> Asymmetric System (numerator: ozone / denominator: area)*
+Demo example <code>Object of Interest</code> pattern: *[Ratio Object of Interests](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/DT/DT8.mmd) -> entity per area constrained -> [entity per area constrained VDP147](https://github.com/mabablue/I-ADOPT-patterns/blob/main/md/GEN/VDP/VDP147.md) -> Asymmetric System (numerator: ozone / denominator: area)*
 
 <img width="383" height="151" alt="image" src="https://github.com/user-attachments/assets/b9d1aba0-57c9-40a6-8454-8bf4c67a02d4" />
 
